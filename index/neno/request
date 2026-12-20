@@ -1,0 +1,3 @@
+# neno/request: reads one HTTP request
+# ships inside Neno, not downloaded
+version 1  built-in  neno 0.2.0

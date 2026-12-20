@@ -1,0 +1,3 @@
+# neno/rows: helpers for lists of rows held as JSON
+# ships inside Neno, not downloaded
+version 1  built-in  neno 0.2.0

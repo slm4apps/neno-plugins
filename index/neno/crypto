@@ -1,0 +1,3 @@
+# neno/crypto: SHA-256, HMAC-SHA256, hex and base64
+# ships inside Neno, not downloaded
+version 1  built-in  neno 0.2.0

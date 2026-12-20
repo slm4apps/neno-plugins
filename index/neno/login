@@ -1,0 +1,3 @@
+# neno/login: password hashes and sign-in tokens
+# ships inside Neno, not downloaded
+version 1  built-in  neno 0.2.0
